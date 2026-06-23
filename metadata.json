@@ -1,0 +1,6 @@
+{
+  "name": "Traffic Sign Recognition",
+  "description": "An interactive computer vision sandbox that recognizes, augments, and visualizes convolutional neural network processing on traffic signs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
